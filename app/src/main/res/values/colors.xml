@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <color name="bg">#F2F5FA</color>
+  <color name="surface">#FFFFFF</color>
+  <color name="text">#17263A</color>
+  <color name="muted">#5C6D82</color>
+  <color name="primary">#2454A6</color>
+  <color name="on_primary">#FFFFFF</color>
+  <color name="border">#D8E0EB</color>
+  <color name="stock_bg">#E9EFF9</color>
+  <color name="stock_text">#34578D</color>
+  <color name="active_bg">#DDF4E8</color>
+  <color name="active_text">#12623A</color>
+  <color name="repair_bg">#FFF0D4</color>
+  <color name="repair_text">#80530A</color>
+  <color name="retired_bg">#FBE6E6</color>
+  <color name="retired_text">#942C31</color>
+  <color name="accent_bg">#E3EDFF</color>
+</resources>

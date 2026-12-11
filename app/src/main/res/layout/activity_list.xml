@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="@color/bg">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+    <ImageButton android:id="@+id/btnBack" style="@style/IconButton" android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_back" android:contentDescription="@string/back"/>
+    <TextView style="@style/Text.Title" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/list_title" android:layout_weight="1" android:layout_gravity="center_vertical"/>
+  </LinearLayout>
+  <EditText android:id="@+id/etSearch" style="@style/Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="@string/search_hint" android:inputType="text" android:singleLine="true"/>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+    <Spinner android:id="@+id/spStatus" android:layout_width="0dp" android:layout_height="48dp" android:paddingStart="8dp" android:layout_marginBottom="8dp" android:spinnerMode="dropdown" android:layout_weight="1"/>
+    <Spinner android:id="@+id/spSort" android:layout_width="0dp" android:layout_height="48dp" android:paddingStart="8dp" android:layout_marginBottom="8dp" android:spinnerMode="dropdown" android:layout_weight="1"/>
+  </LinearLayout>
+  <TextView android:id="@+id/tvCount" style="@style/Text.Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp"/>
+  <TextView android:id="@+id/tvEmpty" style="@style/Text.Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/empty_list" android:visibility="gone" android:gravity="center"/>
+  <ListView android:id="@+id/lvItems" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:divider="@android:color/transparent" android:dividerHeight="8dp" android:clipToPadding="false" android:paddingBottom="8dp"/>
+  <android.widget.Button android:id="@+id/btnAdd" style="@style/Action" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/add_item" android:layout_marginBottom="0dp"/>
+</LinearLayout>

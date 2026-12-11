@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/bg">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+      <ImageButton android:id="@+id/btnBack" style="@style/IconButton" android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_back" android:contentDescription="@string/back"/>
+      <TextView style="@style/Text.Title" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/detail_title" android:layout_weight="1" android:layout_gravity="center_vertical"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Card" android:layout_marginBottom="10dp">
+      <ImageView android:id="@+id/ivPhoto" android:layout_width="match_parent" android:layout_height="150dp" android:src="@drawable/ic_computer" android:contentDescription="@string/equipment_photo_desc" android:scaleType="fitCenter" android:layout_marginBottom="14dp"/>
+      <TextView android:id="@+id/tvName" style="@style/Text.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp"/>
+      <TextView android:id="@+id/tvStatus" style="@style/Text.Badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp"/>
+      <TextView android:id="@+id/tvData" style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <android.widget.Button android:id="@+id/btnEdit" style="@style/Action" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/edit" android:layout_marginBottom="8dp"/>
+    <android.widget.Button android:id="@+id/btnHistory" style="@style/Action.Secondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/item_history" android:layout_marginBottom="8dp"/>
+    <android.widget.Button android:id="@+id/btnDelete" style="@style/Action.Danger" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/delete" android:layout_marginBottom="8dp"/>
+  </LinearLayout>
+</ScrollView>

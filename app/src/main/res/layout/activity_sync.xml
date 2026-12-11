@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/bg">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+      <ImageButton android:id="@+id/btnBack" style="@style/IconButton" android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_back" android:contentDescription="@string/back"/>
+      <TextView style="@style/Text.Title" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/sync_title" android:layout_weight="1" android:layout_gravity="center_vertical"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Card" android:layout_marginBottom="10dp">
+      <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sync_hint" android:layout_marginBottom="12dp"/>
+      <EditText android:id="@+id/etServer" style="@style/Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="@string/server_hint" android:inputType="textUri" android:singleLine="true"/>
+      <EditText android:id="@+id/etKey" style="@style/Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="@string/key_hint" android:inputType="textPassword" android:saveEnabled="false"/>
+      <android.widget.Button android:id="@+id/btnUpload" style="@style/Action" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/upload" android:layout_marginBottom="8dp"/>
+      <android.widget.Button android:id="@+id/btnDownload" style="@style/Action.Secondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/download" android:layout_marginBottom="8dp"/>
+      <TextView android:id="@+id/tvResult" style="@style/Text.Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sync_idle" android:layout_marginBottom="4dp"/>
+    </LinearLayout>
+  </LinearLayout>
+</ScrollView>
