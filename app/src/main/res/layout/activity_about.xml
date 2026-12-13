@@ -6,7 +6,7 @@
       <TextView style="@style/Text.Title" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/about" android:layout_weight="1" android:layout_gravity="center_vertical"/>
     </LinearLayout>
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Card" android:layout_marginBottom="10dp">
-      <ImageView android:layout_width="match_parent" android:layout_height="110dp" android:src="@drawable/ic_person" android:contentDescription="@string/avatar_desc" android:scaleType="fitCenter" android:layout_marginBottom="10dp"/>
+      <ImageView android:layout_width="match_parent" android:layout_height="110dp" android:src="@drawable/author_photo" android:contentDescription="@string/avatar_desc" android:scaleType="fitCenter" android:layout_marginBottom="10dp"/>
       <TextView style="@style/Text.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_name" android:gravity="center"/>
       <TextView style="@style/Text.Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_group" android:layout_marginBottom="16dp" android:gravity="center"/>
       <TextView style="@style/Text.Section" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_heading" android:layout_marginBottom="8dp"/>
@@ -16,3 +16,4 @@
     <android.widget.Button android:id="@+id/btnFinish" style="@style/Action" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/back" android:layout_marginBottom="8dp"/>
   </LinearLayout>
 </ScrollView>
+
